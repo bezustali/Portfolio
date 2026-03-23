@@ -1,5 +1,9 @@
 ## Проекты:
 
+### [SocowVector](https://github.com/bezustali/Portfolio/tree/main/Projects/SocowVector)
+
+Реализация аналога `std::vector` с small-object и copy-on-write оптимизациями.
+
 ### [Bitset](https://github.com/bezustali/Portfolio/tree/main/Projects/Bitset)
 
 Собственная реализация класса STL `bitset`, соответствующего стандарту C++.
