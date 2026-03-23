@@ -1,5 +1,11 @@
 ## Проекты:
 
+### [Beta-Codeforces](https://github.com/bezustali/Portfolio/tree/main/Projects/Beta-Codeforces)
+
+Full-stack веб-приложение на Java на базе Spring Framework: реализация backend-архитектуры с ис-
+пользованием Spring Boot, Spring Data JPA, REST API, JPA-сущностей и репозиториев, а также
+frontend на React с роутингом, авторизацией и асинхронной загрузкой данных.
+
 ### [Alpha-Codeforces](https://github.com/bezustali/Portfolio/tree/main/Projects/Aplha-Codeforces)
 
 Full-stack веб-приложение на Java: реализация backend-архитектуры по паттерну MVC и интеграция
