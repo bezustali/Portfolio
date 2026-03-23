@@ -1,0 +1,28 @@
+.title {
+    color: var(--caption-color);
+    font-weight: bold;
+    font-size: larger;
+}
+
+.article{
+    margin-top: 1rem;
+}
+
+.information {
+    color: var(--notice-color);
+    font-size: smaller;
+}
+
+.body {
+    border-left: var(--data-border);
+    border-left-width: 4px;
+}
+
+.body p {
+    font-size: 0.87rem;
+    padding-left: 1rem;
+}
+
+.body p:last-child {
+    margin-bottom: 0.5rem;
+}

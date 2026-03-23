@@ -1,5 +1,11 @@
 ## Проекты:
 
+### [Alpha-Codeforces](https://github.com/bezustali/Portfolio/tree/main/Projects/Aplha-Codeforces)
+
+Full-stack веб-приложение на Java: реализация backend-архитектуры по паттерну MVC и интеграция
+с базой данных, а также использование серверного рендеринга через Freemarker и динамической
+загрузки данных через AJAX. Разработана система разграничения прав на основе ролей (RBAC).
+
 ### [ExpressionParser](https://github.com/bezustali/Portfolio/tree/main/Projects/ExpressionParser)
 
 Система разбора и вычисления арифметических выражений с рекурсивным спуском, обработкой синтаксических и вычислительных

@@ -1,0 +1,27 @@
+.title {
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: var(--caption-color);
+}
+
+#title, textarea.content {
+    margin-bottom: 1rem;
+}
+
+#title, .table-form {
+    box-sizing: border-box;
+    border-spacing: 0;
+    width: 100%;
+}
+
+textarea.content {
+    resize: vertical;
+    width: 100%;
+    height: 35rem
+}
+
+.error {
+    color: var(--error-color);
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+}
