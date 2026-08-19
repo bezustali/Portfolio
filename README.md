@@ -1,6 +1,10 @@
 ## Проекты:
 
-### [Bank](https://github.com/bezustali/Portfolio/tree/main/Projects/Bank)
+### [Implementor](https://github.com/ipakhovskiy/Portfolio/tree/main/Projects/Bank)
+Утилита на Java, генерирующая реализации классов и интерфейсов по reflection, с поддержкой сбор-
+ки в формате .jar.
+
+### [Bank](https://github.com/ipakhovskiy/Portfolio/tree/main/Projects/Bank)
 Потокобезопасное приложение на Java: проектирование backend-архитектуры банковского сервиса с использованием Java RMI, Java Serialization и пакета `java.util.concurrent`.
 Реализована потокобезопасная синхронизация транзакций в реальном времени, локальное изолированное кэширование счетов и проверка персональных данных.
 Покрыто тестами с использованием фреймворка JUnit.
