@@ -1,6 +1,6 @@
 ## Проекты:
 
-### [Implementor](https://github.com/ipakhovskiy/Portfolio/tree/main/Projects/Bank)
+### [Implementor](https://github.com/ipakhovskiy/Portfolio/tree/main/Projects/Implementor)
 Утилита на Java, генерирующая реализации классов и интерфейсов по reflection, с поддержкой сбор-
 ки в формате .jar.
 
