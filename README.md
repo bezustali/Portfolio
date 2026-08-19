@@ -1,5 +1,10 @@
 ## Проекты:
 
+### [Bank](https://github.com/bezustali/Portfolio/tree/main/Projects/Bank)
+Потокобезопасное приложение на Java: проектирование backend-архитектуры банковского сервиса с использованием Java RMI, Java Serialization и пакета `java.util.concurrent`.
+Реализована потокобезопасная синхронизация транзакций в реальном времени, локальное изолированное кэширование счетов и проверка персональных данных.
+Покрыто тестами с использованием фреймворка JUnit.
+
 ### [Beta-Codeforces](https://github.com/bezustali/Portfolio/tree/main/Projects/Beta-Codeforces)
 
 Full-stack веб-приложение на Java на базе Spring Framework: реализация backend-архитектуры с ис-
