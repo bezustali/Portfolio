@@ -1,8 +1,7 @@
 ## Проекты:
 
 ### [Implementor](https://github.com/ipakhovskiy/Portfolio/tree/main/Projects/Implementor)
-Утилита на Java, генерирующая реализации классов и интерфейсов по reflection, с поддержкой сбор-
-ки в формате .jar.
+Утилита на Java, генерирующая реализации классов и интерфейсов по reflection, с поддержкой сборки в формате .jar.
 
 ### [Bank](https://github.com/ipakhovskiy/Portfolio/tree/main/Projects/Bank)
 Потокобезопасное приложение на Java: проектирование backend-архитектуры банковского сервиса с использованием Java RMI, Java Serialization и пакета `java.util.concurrent`.
